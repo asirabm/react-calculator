@@ -43,6 +43,29 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
+
+
+
+
+
+
+
+
+
+
+
+| Notebook | Description |
+|---|---|
+| `01_data_exploration.ipynb` | Explores the UCF-Crime dataset and examines its structure and video categories. |
+| `02_video_preprocessing.ipynb` | Processes anomalous videos and extracts frame-level features using ResNet50. |
+| `03_normal_video_processing.ipynb` | Processes normal videos and extracts their features. |
+| `feature_dataset_verification_and_preparation.ipynb` | Verifies the extracted features and prepares the datasets for model training and evaluation. |
+| `05_lstm_model_training.ipynb` | Implements and trains the LSTM model using the prepared video features. |
+| `06_model_comparison.ipynb` | Evaluates and compares the LSTM and Logistic Regression models. |
+
+
+
+
 To learn React, check out the [React documentation](https://reactjs.org/).
 
 ### Code Splitting
